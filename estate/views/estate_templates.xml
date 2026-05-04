@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <template id="estate_properties_template">
+        <t t-call="website.layout">
+            <div class="container">
+                <h1>Properties</h1>
+
+                <ul>
+                    <t t-foreach="properties" t-as="p">
+                        <li><t t-esc="p.name"/></li>
+                    </t>
+                </ul>
+
+            </div>
+        </t>
+    </template>
+
+</odoo>
